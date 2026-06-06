@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Secure Checkout - Turpotic</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles/global_style.css" />
+    <link rel="stylesheet" href="./styles/payment.css" />
+  </head>
+  <body>
+    <header class="header">
+      <!----------Navbar----------->
+      <nav class="navbar">
+        <div class="nav-logo"><a href="index.html">TURPO<span>TIC</span></a></div>
+        <div class="nav-links">
+          <a href="index.html" class="nav-item">Home</a>
+          <a href="buy.html" class="nav-item">Car</a>
+          <a href="rent.html" class="nav-item">Rent</a>
+          <a href="motorcycle.html" class="nav-item">Motorcycles</a>
+        </div>
+        <div class="nav-icons">
+          <a href="#">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+              ></path>
+            </svg>
+          </a>
+          <a href="#">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"
+              ></path>
+            </svg>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="checkout-section">
+      <p class="checkout-subtitle">Secure Checkout</p>
+      <h1 class="checkout-main-title">Confirm Your Order</h1>
+
+      <div class="checkout-grid">
+        <div class="checkout-left-col">
+          <div class="secure-encryption-banner">
+            <div class="shield-icon-container">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+              >
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <div class="banner-info">
+              <h4>Secure Encryption</h4>
+              <p>
+                Your payment data is protected by bank-level SSL encryption.
+              </p>
+            </div>
+          </div>
+
+          <form class="payment-inputs-panel" onsubmit="event.preventDefault()">
+            <div class="input-block">
+              <label for="holdername">Cardholder Name</label>
+              <div class="field-input-wrapper">
+                <input
+                  type="text"
+                  id="holdername"
+                  placeholder="ALEXANDER KINETIC"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="input-block">
+              <label for="cardnum">Card Number</label>
+              <div class="field-input-wrapper">
+                <input
+                  type="text"
+                  id="cardnum"
+                  placeholder="0000 0000 0000 2531"
+                  required
+                />
+                <div class="inner-icon">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <rect
+                      x="1"
+                      y="4"
+                      width="22"
+                      height="16"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <line x1="1" y1="10" x2="23" y2="10"></line>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="inputs-row-split">
+              <div class="input-block">
+                <label for="expirydate">Expiry Date</label>
+                <div class="field-input-wrapper">
+                  <input
+                    type="text"
+                    id="expirydate"
+                    placeholder="MM / YY"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="input-block">
+                <label for="cvvnum">CVV / CVC</label>
+                <div class="field-input-wrapper">
+                  <input
+                    type="password"
+                    id="cvvnum"
+                    maxlength="4"
+                    placeholder="***"
+                    required
+                  />
+                  <div class="inner-icon">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                      <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button type="submit" class="submit-payment-btn">Pay Now</button>
+            <p class="checkout-disclaimer">
+              Transaction processed by Turpotic Secure Systems Inc.
+            </p>
+          </form>
+        </div>
+
+        <div class="checkout-right-col">
+          <div class="preview-media-holder">
+            <img
+              src="./assets/buy/card_3.webp"
+              alt="Audi RS E-TRON GT"
+              class="car-render-img"
+            />
+            <span class="premium-tag-overlay">Premium Fleet</span>
+          </div>
+
+          <div class="invoice-breakdown-area">
+            <h2 class="invoice-car-name">RS E-TRON GT</h2>
+            <p class="invoice-car-spec">Heritage Silver | 2024</p>
+
+            <div class="invoice-table-list">
+              <div class="invoice-item-row">
+                <span class="invoice-item-label">Vehicle Base Price</span>
+                <span class="invoice-item-value">$124,500.00</span>
+              </div>
+              <div class="invoice-item-row">
+                <span class="invoice-item-label">Carbon Package Upgrade</span>
+                <span class="invoice-item-value">$12,000.00</span>
+              </div>
+              <div class="invoice-item-row">
+                <span class="invoice-item-label">Estimated Tax (8%)</span>
+                <span class="invoice-item-value">$10,920.00</span>
+              </div>
+              <div class="invoice-item-row">
+                <span class="invoice-item-label">Shipping & Handling</span>
+                <span class="invoice-item-value free-complementary">FREE</span>
+              </div>
+            </div>
+
+            <div class="grand-total-block">
+              <div>
+                <p class="grand-total-label">Total Investment</p>
+                <p class="grand-total-sum">$147,420.00</p>
+              </div>
+              <div class="invoice-currency-badge">USD</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">TURPO<span>TIC</span></div>
+          <p>
+            Redefining the automotive experience through curated excellence and
+            technical precision.
+          </p>
+        </div>
+        <div class="footer-column">
+          <h5>GALLERY</h5>
+          <ul>
+            <li><a href="#">Sale</a></li>
+            <li><a href="#">Rent</a></li>
+            <li><a href="#">Motorcycles</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h5>SUPPORT</h5>
+          <ul>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-copyright">
+          © 2026 TURPOTIC GALLERY. PRECISION MOTION DEFINED.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
